@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YT Music Sync & Volume",
+  "version": "1.0.0",
+  "description": "Synced karaoke lyrics with click-to-seek, album-color ambient, and wheel volume control for YouTube Music.",
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
